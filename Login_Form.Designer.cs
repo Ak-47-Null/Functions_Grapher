@@ -28,76 +28,78 @@
         /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            Username = new TextBox();
-            Password = new TextBox();
-            Enter = new Button();
-            Create_account_button = new Button();
-            Error_message = new Label();
+            title_label = new Label();
+            username_box = new TextBox();
+            password_box = new TextBox();
+            login_btn = new Button();
+            create_acnt_btn = new Button();
+            error_msg_label = new Label();
             SuspendLayout();
             // 
-            // label1
+            // title_label
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(33, 9);
-            label1.Name = "label1";
-            label1.Size = new Size(81, 60);
-            label1.TabIndex = 0;
-            label1.Text = "DEGrapher\r\nLogin\r\n\r\n";
-            label1.Click += label1_Click;
+            title_label.AutoSize = true;
+            title_label.Location = new Point(33, 9);
+            title_label.Name = "title_label";
+            title_label.Size = new Size(81, 60);
+            title_label.TabIndex = 0;
+            title_label.Text = "DEGrapher\r\nLogin\r\n\r\n";
+            title_label.Click += label1_Click;
             // 
-            // Username
+            // username_box
             // 
-            Username.Location = new Point(33, 96);
-            Username.Name = "Username";
-            Username.Size = new Size(647, 27);
-            Username.TabIndex = 1;
+            username_box.Location = new Point(33, 96);
+            username_box.Name = "username_box";
+            username_box.Size = new Size(647, 27);
+            username_box.TabIndex = 1;
+            username_box.Text = "Enter username:";
             // 
-            // Password
+            // password_box
             // 
-            Password.Location = new Point(33, 173);
-            Password.Name = "Password";
-            Password.Size = new Size(639, 27);
-            Password.TabIndex = 2;
+            password_box.Location = new Point(33, 173);
+            password_box.Name = "password_box";
+            password_box.Size = new Size(639, 27);
+            password_box.TabIndex = 2;
+            password_box.Text = "Enter password:";
             // 
-            // Enter
+            // login_btn
             // 
-            Enter.Location = new Point(565, 232);
-            Enter.Name = "Enter";
-            Enter.Size = new Size(118, 51);
-            Enter.TabIndex = 3;
-            Enter.Text = "Enter";
-            Enter.UseVisualStyleBackColor = true;
+            login_btn.Location = new Point(565, 232);
+            login_btn.Name = "login_btn";
+            login_btn.Size = new Size(118, 51);
+            login_btn.TabIndex = 3;
+            login_btn.Text = "Enter";
+            login_btn.UseVisualStyleBackColor = true;
             // 
-            // Create_account_button
+            // create_acnt_btn
             // 
-            Create_account_button.Location = new Point(46, 281);
-            Create_account_button.Name = "Create_account_button";
-            Create_account_button.Size = new Size(299, 91);
-            Create_account_button.TabIndex = 4;
-            Create_account_button.Text = "Create Account";
-            Create_account_button.UseVisualStyleBackColor = true;
+            create_acnt_btn.Location = new Point(46, 281);
+            create_acnt_btn.Name = "create_acnt_btn";
+            create_acnt_btn.Size = new Size(299, 91);
+            create_acnt_btn.TabIndex = 4;
+            create_acnt_btn.Text = "Create Account";
+            create_acnt_btn.UseVisualStyleBackColor = true;
             // 
-            // Error_message
+            // error_msg_label
             // 
-            Error_message.AutoSize = true;
-            Error_message.Location = new Point(64, 400);
-            Error_message.Name = "Error_message";
-            Error_message.Size = new Size(44, 20);
-            Error_message.TabIndex = 5;
-            Error_message.Text = "Error:";
+            error_msg_label.AutoSize = true;
+            error_msg_label.Location = new Point(64, 400);
+            error_msg_label.Name = "error_msg_label";
+            error_msg_label.Size = new Size(44, 20);
+            error_msg_label.TabIndex = 5;
+            error_msg_label.Text = "Error:";
             // 
             // Login_Form
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(Error_message);
-            Controls.Add(Create_account_button);
-            Controls.Add(Enter);
-            Controls.Add(Password);
-            Controls.Add(Username);
-            Controls.Add(label1);
+            Controls.Add(error_msg_label);
+            Controls.Add(create_acnt_btn);
+            Controls.Add(login_btn);
+            Controls.Add(password_box);
+            Controls.Add(username_box);
+            Controls.Add(title_label);
             Name = "Login_Form";
             Text = "Login_Form";
             ResumeLayout(false);
@@ -112,5 +114,11 @@
         private Button Enter;
         private Button Create_account_button;
         private Label Error_message;
+        private Label title_label;
+        private TextBox username_box;
+        private TextBox password_box;
+        private Button login_btn;
+        private Button create_acnt_btn;
+        private Label error_msg_label;
     }
 }

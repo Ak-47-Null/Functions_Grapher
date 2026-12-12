@@ -28,94 +28,96 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Username = new TextBox();
-            Password = new TextBox();
-            Confirm_password = new TextBox();
-            DateOfBirth = new TextBox();
-            Email = new TextBox();
-            label1 = new Label();
-            Error_message = new Label();
-            Enter = new Button();
+            username_box = new TextBox();
+            password_box = new TextBox();
+            confirm_password_box = new TextBox();
+            dob_box = new TextBox();
+            email_box = new TextBox();
+            title_label = new Label();
+            error_msg_label = new Label();
+            create_acnt_btn = new Button();
             SuspendLayout();
             // 
-            // Username
+            // username_box
             // 
-            Username.Location = new Point(24, 76);
-            Username.Name = "Username";
-            Username.Size = new Size(707, 27);
-            Username.TabIndex = 0;
-            Username.Text = "Enter Username:";
+            username_box.Location = new Point(24, 76);
+            username_box.Name = "username_box";
+            username_box.Size = new Size(707, 27);
+            username_box.TabIndex = 0;
+            username_box.Text = "Enter Username:";
             // 
-            // Password
+            // password_box
             // 
-            Password.Location = new Point(24, 137);
-            Password.Name = "Password";
-            Password.Size = new Size(704, 27);
-            Password.TabIndex = 1;
-            Password.Text = "Enter Password:";
+            password_box.Location = new Point(24, 137);
+            password_box.Name = "password_box";
+            password_box.Size = new Size(704, 27);
+            password_box.TabIndex = 1;
+            password_box.Text = "Enter Password:";
             // 
-            // Confirm_password
+            // confirm_password_box
             // 
-            Confirm_password.Location = new Point(28, 205);
-            Confirm_password.Name = "Confirm_password";
-            Confirm_password.Size = new Size(703, 27);
-            Confirm_password.TabIndex = 2;
-            Confirm_password.Text = "Re-enter password:";
+            confirm_password_box.Location = new Point(28, 205);
+            confirm_password_box.Name = "confirm_password_box";
+            confirm_password_box.Size = new Size(703, 27);
+            confirm_password_box.TabIndex = 2;
+            confirm_password_box.Text = "Re-enter password:";
             // 
-            // DateOfBirth
+            // dob_box
             // 
-            DateOfBirth.Location = new Point(26, 285);
-            DateOfBirth.Name = "DateOfBirth";
-            DateOfBirth.Size = new Size(707, 27);
-            DateOfBirth.TabIndex = 3;
+            dob_box.Location = new Point(26, 285);
+            dob_box.Name = "dob_box";
+            dob_box.PlaceholderText = "DoB:";
+            dob_box.Size = new Size(707, 27);
+            dob_box.TabIndex = 3;
             // 
-            // Email
+            // email_box
             // 
-            Email.Location = new Point(26, 354);
-            Email.Name = "Email";
-            Email.Size = new Size(700, 27);
-            Email.TabIndex = 4;
+            email_box.Location = new Point(26, 354);
+            email_box.Name = "email_box";
+            email_box.PlaceholderText = "Email:";
+            email_box.Size = new Size(700, 27);
+            email_box.TabIndex = 4;
             // 
-            // label1
+            // title_label
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(21, 20);
-            label1.Name = "label1";
-            label1.Size = new Size(50, 20);
-            label1.TabIndex = 5;
-            label1.Text = "label1";
+            title_label.AutoSize = true;
+            title_label.Location = new Point(21, 20);
+            title_label.Name = "title_label";
+            title_label.Size = new Size(106, 20);
+            title_label.TabIndex = 5;
+            title_label.Text = "CreateAccount";
             // 
-            // Error_message
+            // error_msg_label
             // 
-            Error_message.AutoSize = true;
-            Error_message.Location = new Point(28, 405);
-            Error_message.Name = "Error_message";
-            Error_message.Size = new Size(44, 20);
-            Error_message.TabIndex = 6;
-            Error_message.Text = "Error:";
+            error_msg_label.AutoSize = true;
+            error_msg_label.Location = new Point(28, 405);
+            error_msg_label.Name = "error_msg_label";
+            error_msg_label.Size = new Size(44, 20);
+            error_msg_label.TabIndex = 6;
+            error_msg_label.Text = "Error:";
             // 
-            // Enter
+            // create_acnt_btn
             // 
-            Enter.Location = new Point(517, 399);
-            Enter.Name = "Enter";
-            Enter.Size = new Size(243, 34);
-            Enter.TabIndex = 7;
-            Enter.Text = "Enter";
-            Enter.UseVisualStyleBackColor = true;
+            create_acnt_btn.Location = new Point(517, 399);
+            create_acnt_btn.Name = "create_acnt_btn";
+            create_acnt_btn.Size = new Size(243, 34);
+            create_acnt_btn.TabIndex = 7;
+            create_acnt_btn.Text = "Create account";
+            create_acnt_btn.UseVisualStyleBackColor = true;
             // 
             // Create_account
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(Enter);
-            Controls.Add(Error_message);
-            Controls.Add(label1);
-            Controls.Add(Email);
-            Controls.Add(DateOfBirth);
-            Controls.Add(Confirm_password);
-            Controls.Add(Password);
-            Controls.Add(Username);
+            Controls.Add(create_acnt_btn);
+            Controls.Add(error_msg_label);
+            Controls.Add(title_label);
+            Controls.Add(email_box);
+            Controls.Add(dob_box);
+            Controls.Add(confirm_password_box);
+            Controls.Add(password_box);
+            Controls.Add(username_box);
             Name = "Create_account";
             Text = "Create_account";
             ResumeLayout(false);
@@ -129,8 +131,16 @@
         private TextBox Confirm_password;
         private TextBox DateOfBirth;
         private TextBox Email;
-        private Label label1;
+        private Label CreateAccount;
         private Label Error_message;
-        private Button Enter;
+        private Button create_acnt_btn;
+        private TextBox username_button;
+        private Label title_label;
+        private TextBox username_box;
+        private TextBox password_box;
+        private TextBox confirm_password_box;
+        private TextBox dob_box;
+        private TextBox email_box;
+        private Label error_msg_label;
     }
 }
