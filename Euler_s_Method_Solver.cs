@@ -29,7 +29,6 @@ public sealed class EulerSolver
             (x0, y0)
         };
 
-        // Automatically determine direction.
         double direction = Math.Sign(xEnd - x0);
 
         double x = x0;
@@ -79,7 +78,6 @@ public sealed class EulerSolver
         return points;
     }
 
-    // Solves across a complete interval using the initial condition.
     public List<(double X, double Y)> SolveRange(
         Func<double, double, double> derivative,
         double initialX,
@@ -100,25 +98,21 @@ public sealed class EulerSolver
             throw new ArgumentException(
                 "Initial x must be inside the requested interval.");
 
-        // Solve backwards from the initial condition.
         var backward = Solve(
             derivative, initialX, initialY,
             xMin, stepSize);
 
-        // Solve forwards from the initial condition.
         var forward = Solve(
             derivative, initialX, initialY,
             xMax, stepSize);
 
         var result = new List<(double X, double Y)>();
 
-        // Reverse the backward points so x increases.
         for (int i = backward.Count - 1; i >= 0; i--)
         {
             result.Add(backward[i]);
         }
 
-        // Add forward points, excluding the duplicate initial point.
         for (int i = 1; i < forward.Count; i++)
         {
             result.Add(forward[i]);
