@@ -126,15 +126,8 @@
 
         #endregion
 
-        private TextBox Username;
-        private TextBox Password;
-        private TextBox Confirm_password;
-        private TextBox DateOfBirth;
-        private TextBox Email;
-        private Label CreateAccount;
-        private Label Error_message;
+
         private Button create_acnt_btn;
-        private TextBox username_button;
         private Label title_label;
         private TextBox username_box;
         private TextBox password_box;

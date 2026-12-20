@@ -34,6 +34,7 @@
             login_btn = new Button();
             create_acnt_btn = new Button();
             error_msg_label = new Label();
+            show_pwd_btn = new Button();
             SuspendLayout();
             // 
             // title_label
@@ -79,6 +80,7 @@
             create_acnt_btn.TabIndex = 4;
             create_acnt_btn.Text = "Create Account";
             create_acnt_btn.UseVisualStyleBackColor = true;
+            create_acnt_btn.Click += create_acnt_btn_Click;
             // 
             // error_msg_label
             // 
@@ -89,11 +91,22 @@
             error_msg_label.TabIndex = 5;
             error_msg_label.Text = "Error:";
             // 
+            // show_pwd_btn
+            // 
+            show_pwd_btn.Location = new Point(578, 171);
+            show_pwd_btn.Name = "show_pwd_btn";
+            show_pwd_btn.Size = new Size(94, 29);
+            show_pwd_btn.TabIndex = 6;
+            show_pwd_btn.Text = "Show👁️";
+            show_pwd_btn.UseVisualStyleBackColor = true;
+            show_pwd_btn.Click += show_pwd_btn_Click;
+            // 
             // Login_Form
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
+            Controls.Add(show_pwd_btn);
             Controls.Add(error_msg_label);
             Controls.Add(create_acnt_btn);
             Controls.Add(login_btn);
@@ -108,17 +121,13 @@
 
         #endregion
 
-        private Label label1;
-        private TextBox Username;
-        private TextBox Password;
-        private Button Enter;
-        private Button Create_account_button;
-        private Label Error_message;
+
         private Label title_label;
         private TextBox username_box;
         private TextBox password_box;
         private Button login_btn;
         private Button create_acnt_btn;
         private Label error_msg_label;
+        private Button show_pwd_btn;
     }
 }
