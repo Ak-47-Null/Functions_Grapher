@@ -51,17 +51,17 @@
             // 
             username_box.Location = new Point(33, 96);
             username_box.Name = "username_box";
+            username_box.PlaceholderText = "Enter username:";
             username_box.Size = new Size(647, 27);
             username_box.TabIndex = 1;
-            username_box.Text = "Enter username:";
             // 
             // password_box
             // 
             password_box.Location = new Point(33, 173);
             password_box.Name = "password_box";
+            password_box.PlaceholderText = "Enter password:";
             password_box.Size = new Size(639, 27);
             password_box.TabIndex = 2;
-            password_box.Text = "Enter password:";
             // 
             // login_btn
             // 
