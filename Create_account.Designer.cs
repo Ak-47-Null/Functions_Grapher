@@ -104,6 +104,7 @@
             create_acnt_btn.TabIndex = 7;
             create_acnt_btn.Text = "Create account";
             create_acnt_btn.UseVisualStyleBackColor = true;
+            create_acnt_btn.Click += create_acnt_btn_Click;
             // 
             // Create_account
             // 
