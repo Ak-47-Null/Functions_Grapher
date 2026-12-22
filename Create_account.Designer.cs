@@ -42,25 +42,25 @@
             // 
             username_box.Location = new Point(24, 76);
             username_box.Name = "username_box";
+            username_box.PlaceholderText = "Enter Username:";
             username_box.Size = new Size(707, 27);
             username_box.TabIndex = 0;
-            username_box.Text = "Enter Username:";
             // 
             // password_box
             // 
             password_box.Location = new Point(24, 137);
             password_box.Name = "password_box";
+            password_box.PlaceholderText = "Enter Password:";
             password_box.Size = new Size(704, 27);
             password_box.TabIndex = 1;
-            password_box.Text = "Enter Password:";
             // 
             // confirm_password_box
             // 
             confirm_password_box.Location = new Point(28, 205);
             confirm_password_box.Name = "confirm_password_box";
+            confirm_password_box.PlaceholderText = "Re-enter password:";
             confirm_password_box.Size = new Size(703, 27);
             confirm_password_box.TabIndex = 2;
-            confirm_password_box.Text = "Re-enter password:";
             // 
             // dob_box
             // 
